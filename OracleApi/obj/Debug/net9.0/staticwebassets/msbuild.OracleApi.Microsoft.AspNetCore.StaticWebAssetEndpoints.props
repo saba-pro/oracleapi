@@ -1,0 +1,28 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/OracleApi/clients.axrz5wostw.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\clients.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"axrz5wostw"},{"Name":"integrity","Value":"sha256-4mJsOjfUMeeOg1gSikifUT74HhCZrewG1fdJ9/aPEA0="},{"Name":"label","Value":"_content/OracleApi/clients.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"6916"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u00224mJsOjfUMeeOg1gSikifUT74HhCZrewG1fdJ9/aPEA0=\u0022"},{"Name":"Last-Modified","Value":"Sat, 06 Dec 2025 13:47:08 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/OracleApi/clients.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\clients.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-4mJsOjfUMeeOg1gSikifUT74HhCZrewG1fdJ9/aPEA0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"6916"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u00224mJsOjfUMeeOg1gSikifUT74HhCZrewG1fdJ9/aPEA0=\u0022"},{"Name":"Last-Modified","Value":"Sat, 06 Dec 2025 13:47:08 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/OracleApi/index.0uof620qjk.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"0uof620qjk"},{"Name":"integrity","Value":"sha256-iEagLuZ3Jnj8JNFJTRp3WWCTlmbbxA\u002BPtb2EIA7m2sQ="},{"Name":"label","Value":"_content/OracleApi/index.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"524"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022iEagLuZ3Jnj8JNFJTRp3WWCTlmbbxA\u002BPtb2EIA7m2sQ=\u0022"},{"Name":"Last-Modified","Value":"Sat, 06 Dec 2025 12:57:10 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/OracleApi/index.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-iEagLuZ3Jnj8JNFJTRp3WWCTlmbbxA\u002BPtb2EIA7m2sQ="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"524"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022iEagLuZ3Jnj8JNFJTRp3WWCTlmbbxA\u002BPtb2EIA7m2sQ=\u0022"},{"Name":"Last-Modified","Value":"Sat, 06 Dec 2025 12:57:10 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

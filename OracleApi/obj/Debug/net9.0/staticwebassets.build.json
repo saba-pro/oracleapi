@@ -1,0 +1,702 @@
+{
+  "Version": 1,
+  "Hash": "bB88PlWq7EOWvHrfKyZXOcJrwi1J+/mb05vfULg7Yqg=",
+  "Source": "OracleApi",
+  "BasePath": "_content/OracleApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "OracleApi\\wwwroot",
+      "Source": "OracleApi",
+      "ContentRoot": "E:\\OracleApi\\wwwroot\\",
+      "BasePath": "_content/OracleApi",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "E:\\OracleApi\\obj\\Debug\\net9.0\\compressed\\6pmlxrtrr0-0uof620qjk.gz",
+      "SourceId": "OracleApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\OracleApi\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/OracleApi",
+      "RelativePath": "index#[.{fingerprint=0uof620qjk}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "E:\\OracleApi\\wwwroot\\index.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "dca5a00e41",
+      "Integrity": "Y3LMNwWPFBSxlbOCTNlM/dTioN7n5mDLXSg9d9coP3U=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "E:\\OracleApi\\wwwroot\\index.html"
+    },
+    {
+      "Identity": "E:\\OracleApi\\obj\\Debug\\net9.0\\compressed\\nvkuuxedee-axrz5wostw.gz",
+      "SourceId": "OracleApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\OracleApi\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/OracleApi",
+      "RelativePath": "clients#[.{fingerprint=axrz5wostw}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "E:\\OracleApi\\wwwroot\\clients.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "fx0lw8cdwb",
+      "Integrity": "Dcg9al5L5QO90al846Qoq3O8pSyzYz23Ot5x/yqOBw0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "E:\\OracleApi\\wwwroot\\clients.html"
+    },
+    {
+      "Identity": "E:\\OracleApi\\wwwroot\\clients.html",
+      "SourceId": "OracleApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\OracleApi\\wwwroot\\",
+      "BasePath": "_content/OracleApi",
+      "RelativePath": "clients#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "axrz5wostw",
+      "Integrity": "4mJsOjfUMeeOg1gSikifUT74HhCZrewG1fdJ9/aPEA0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\clients.html"
+    },
+    {
+      "Identity": "E:\\OracleApi\\wwwroot\\index.html",
+      "SourceId": "OracleApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\OracleApi\\wwwroot\\",
+      "BasePath": "_content/OracleApi",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "0uof620qjk",
+      "Integrity": "iEagLuZ3Jnj8JNFJTRp3WWCTlmbbxA+Ptb2EIA7m2sQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "clients.axrz5wostw.html",
+      "AssetFile": "E:\\OracleApi\\obj\\Debug\\net9.0\\compressed\\nvkuuxedee-axrz5wostw.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000497017893"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2011"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Dcg9al5L5QO90al846Qoq3O8pSyzYz23Ot5x/yqOBw0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Dec 2025 13:47:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"4mJsOjfUMeeOg1gSikifUT74HhCZrewG1fdJ9/aPEA0=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "axrz5wostw"
+        },
+        {
+          "Name": "label",
+          "Value": "clients.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4mJsOjfUMeeOg1gSikifUT74HhCZrewG1fdJ9/aPEA0="
+        }
+      ]
+    },
+    {
+      "Route": "clients.axrz5wostw.html",
+      "AssetFile": "E:\\OracleApi\\wwwroot\\clients.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6916"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4mJsOjfUMeeOg1gSikifUT74HhCZrewG1fdJ9/aPEA0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Dec 2025 13:47:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "axrz5wostw"
+        },
+        {
+          "Name": "label",
+          "Value": "clients.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4mJsOjfUMeeOg1gSikifUT74HhCZrewG1fdJ9/aPEA0="
+        }
+      ]
+    },
+    {
+      "Route": "clients.axrz5wostw.html.gz",
+      "AssetFile": "E:\\OracleApi\\obj\\Debug\\net9.0\\compressed\\nvkuuxedee-axrz5wostw.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2011"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Dcg9al5L5QO90al846Qoq3O8pSyzYz23Ot5x/yqOBw0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Dec 2025 13:47:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "axrz5wostw"
+        },
+        {
+          "Name": "label",
+          "Value": "clients.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Dcg9al5L5QO90al846Qoq3O8pSyzYz23Ot5x/yqOBw0="
+        }
+      ]
+    },
+    {
+      "Route": "clients.html",
+      "AssetFile": "E:\\OracleApi\\obj\\Debug\\net9.0\\compressed\\nvkuuxedee-axrz5wostw.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000497017893"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2011"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Dcg9al5L5QO90al846Qoq3O8pSyzYz23Ot5x/yqOBw0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Dec 2025 13:47:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"4mJsOjfUMeeOg1gSikifUT74HhCZrewG1fdJ9/aPEA0=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4mJsOjfUMeeOg1gSikifUT74HhCZrewG1fdJ9/aPEA0="
+        }
+      ]
+    },
+    {
+      "Route": "clients.html",
+      "AssetFile": "E:\\OracleApi\\wwwroot\\clients.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6916"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4mJsOjfUMeeOg1gSikifUT74HhCZrewG1fdJ9/aPEA0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Dec 2025 13:47:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4mJsOjfUMeeOg1gSikifUT74HhCZrewG1fdJ9/aPEA0="
+        }
+      ]
+    },
+    {
+      "Route": "clients.html.gz",
+      "AssetFile": "E:\\OracleApi\\obj\\Debug\\net9.0\\compressed\\nvkuuxedee-axrz5wostw.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2011"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Dcg9al5L5QO90al846Qoq3O8pSyzYz23Ot5x/yqOBw0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Dec 2025 13:47:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Dcg9al5L5QO90al846Qoq3O8pSyzYz23Ot5x/yqOBw0="
+        }
+      ]
+    },
+    {
+      "Route": "index.0uof620qjk.html",
+      "AssetFile": "E:\\OracleApi\\obj\\Debug\\net9.0\\compressed\\6pmlxrtrr0-0uof620qjk.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.003058103976"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "326"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y3LMNwWPFBSxlbOCTNlM/dTioN7n5mDLXSg9d9coP3U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Dec 2025 12:57:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"iEagLuZ3Jnj8JNFJTRp3WWCTlmbbxA+Ptb2EIA7m2sQ=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0uof620qjk"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-iEagLuZ3Jnj8JNFJTRp3WWCTlmbbxA+Ptb2EIA7m2sQ="
+        }
+      ]
+    },
+    {
+      "Route": "index.0uof620qjk.html",
+      "AssetFile": "E:\\OracleApi\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "524"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iEagLuZ3Jnj8JNFJTRp3WWCTlmbbxA+Ptb2EIA7m2sQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Dec 2025 12:57:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0uof620qjk"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-iEagLuZ3Jnj8JNFJTRp3WWCTlmbbxA+Ptb2EIA7m2sQ="
+        }
+      ]
+    },
+    {
+      "Route": "index.0uof620qjk.html.gz",
+      "AssetFile": "E:\\OracleApi\\obj\\Debug\\net9.0\\compressed\\6pmlxrtrr0-0uof620qjk.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "326"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y3LMNwWPFBSxlbOCTNlM/dTioN7n5mDLXSg9d9coP3U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Dec 2025 12:57:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0uof620qjk"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y3LMNwWPFBSxlbOCTNlM/dTioN7n5mDLXSg9d9coP3U="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "E:\\OracleApi\\obj\\Debug\\net9.0\\compressed\\6pmlxrtrr0-0uof620qjk.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.003058103976"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "326"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y3LMNwWPFBSxlbOCTNlM/dTioN7n5mDLXSg9d9coP3U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Dec 2025 12:57:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"iEagLuZ3Jnj8JNFJTRp3WWCTlmbbxA+Ptb2EIA7m2sQ=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-iEagLuZ3Jnj8JNFJTRp3WWCTlmbbxA+Ptb2EIA7m2sQ="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "E:\\OracleApi\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "524"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iEagLuZ3Jnj8JNFJTRp3WWCTlmbbxA+Ptb2EIA7m2sQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Dec 2025 12:57:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-iEagLuZ3Jnj8JNFJTRp3WWCTlmbbxA+Ptb2EIA7m2sQ="
+        }
+      ]
+    },
+    {
+      "Route": "index.html.gz",
+      "AssetFile": "E:\\OracleApi\\obj\\Debug\\net9.0\\compressed\\6pmlxrtrr0-0uof620qjk.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "326"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y3LMNwWPFBSxlbOCTNlM/dTioN7n5mDLXSg9d9coP3U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 06 Dec 2025 12:57:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y3LMNwWPFBSxlbOCTNlM/dTioN7n5mDLXSg9d9coP3U="
+        }
+      ]
+    }
+  ]
+}

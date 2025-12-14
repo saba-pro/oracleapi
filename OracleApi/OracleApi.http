@@ -1,0 +1,6 @@
+@OracleApi_HostAddress = http://localhost:5161
+
+GET {{OracleApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

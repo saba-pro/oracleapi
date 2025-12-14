@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\OracleApi\\wwwroot\\clients.html",
+      "PackagePath": "staticwebassets\\clients.html"
+    },
+    {
+      "Id": "E:\\OracleApi\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.OracleApi.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.OracleApi.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.OracleApi.props",
+      "PackagePath": "build\\OracleApi.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.OracleApi.props",
+      "PackagePath": "buildMultiTargeting\\OracleApi.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.OracleApi.props",
+      "PackagePath": "buildTransitive\\OracleApi.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
